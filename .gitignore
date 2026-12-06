@@ -1,0 +1,14 @@
+__pycache__/
+*.egg-info/
+build/
+dist/
+.venv/
+
+# Your own collected data and scan output never go in the repo:
+# adverts include sellers' descriptions and sometimes contact details.
+*.sqlite*
+*.db
+scans/
+_local/
+*-scan.json
+*.log
